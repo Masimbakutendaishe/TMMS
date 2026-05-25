@@ -5,7 +5,7 @@ const HeroSection = () => {
   const [hovered, setHovered] = useState(null);
 
   return (
-    <div className="relative w-full min-h-[750px] overflow-hidden bg-white">
+    <div className="relative mt-5 w-full min-h-[750px] overflow-hidden bg-white">
 
       {/* BACKGROUND IMAGE LAYER */}
       <div className="absolute inset-0">
