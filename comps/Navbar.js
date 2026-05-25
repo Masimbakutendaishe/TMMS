@@ -43,6 +43,7 @@ const Navbar = () => {
 
   const handleScroll = () => {
     setActiveDropdown(null);
+    setClickTriggered(false);
     setMobileMenuOpen(false);
   };
 
@@ -223,11 +224,11 @@ const Navbar = () => {
   ];
 
   return (
-    <div className="relative z-50">
+    <div>
 
       {/* NAVBAR */}
 
-      <div className="flex mt-5 justify-between items-center h-[72px] px-6 bg-white backdrop-blur-xl border-b border-[#D4AF37]/20 w-full sticky top-0 z-50 shadow-[0_8px_40px_rgba(0,0,0,0.25)]">
+      <div className="flex justify-between items-center h-[72px] px-6 bg-white backdrop-blur-xl border-b border-[#D4AF37]/20 w-full fixed top-0 left-0 right-0 z-50 shadow-[0_8px_40px_rgba(0,0,0,0.25)]">
 
         {/* LEFT LOGO */}
 
