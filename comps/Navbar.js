@@ -269,8 +269,8 @@ const Navbar = () => {
                 setActiveDropdown(idx);
                 setClickTriggered(false);
               }}
-              onMouseLeave={() => {
-                if (!clickTriggered) {
+              onMouseLeave={(e) => {
+                if (!clickTriggered && !e.relatedTarget?.closest?.('[data-dropdown]')) {
                   setActiveDropdown(null);
                 }
               }}
@@ -379,7 +379,14 @@ const Navbar = () => {
 
 <div
   ref={dropdownRef}
+  data-dropdown
   className="fixed top-[72px] left-0 w-screen min-h-[55vh] bg-[#071529]/85 backdrop-blur-2xl border-t border-[#D4AF37]/20 z-40 flex justify-center items-center py-10"
+  onMouseEnter={() => setActiveDropdown(activeDropdown)}
+  onMouseLeave={() => {
+    if (!clickTriggered) {
+      setActiveDropdown(null);
+    }
+  }}
 >
 
   <div className="w-[94%] grid grid-cols-2 gap-8">
