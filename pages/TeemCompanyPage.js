@@ -14,7 +14,7 @@ export default function CompanyPage() {
   };
 
   return (
-    <div className="relative bg-[#f8fafc] text-gray-800 overflow-hidden">
+    <div className="relative mt-5 bg-[#f8fafc] text-gray-800 overflow-hidden">
 
       {/* BACKGROUND IMAGE */}
       <div className="absolute inset-0">
